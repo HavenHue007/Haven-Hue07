@@ -1,0 +1,5 @@
+# Haven Hue: robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://www.havenhue.com/sitemap.xml
