@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.havenhue.com/sitemap.xml
+Sitemap: http://havenhue007.github.io/Haven-Hue07/sitemap.xml
